@@ -12081,6 +12081,67 @@
       "steps": "1. Ofen auf 200 Grad vorheizen. Kartoffeln im siedenden Salzwasser ca. 20 Min. weich kochen. Wasser abgiessen, Kartoffeln noch heiss schälen und etwas abkühlen lassen. 4 Kartoffeln beiseite legen, den Rest an der Röstiraffel in eine Schüssel reiben.\n2. Frischkäse und Mascarpone mit den geriebenen Kartoffeln mischen und salzen. Bei den Pouletbrüstli mit einem spitzen Messer seitlich eine Tasche einschneiden, mit der Kartoffelmasse füllen und mit Zahnstochern verschliessen. Würzen und in die gefettete Gratinform (ca. 1½ Liter) legen.\n3. Maizena mit Sherry anrühren, mit Rahm und gehackten Tomaten (Pelati) in einer Pfanne unter Rühren aufkochen. Petersilie grob schneiden, Pfefferkörner abtropfen, beides beigeben und würzen. Sauce über die Pouletbrüstli giessen. Die beiseite gestellten Kartoffeln in Scheiben schneiden und ziegelartig neben die Pouletbrüstli legen.\n4. Gratin ca. 30 Min. in der Mitte des vorgeheizten Ofens backen.\nNährwerte pro Portion: 653 kcal, Fett 36 g, Kohlenhydrate 39 g, Eiweiss 43 g.\nTipp: Grüne Pfefferkörner durch frische, in Streifen geschnittene Chilis ersetzen. Lässt sich vorbereiten: Gratin ca. ½ Tag im Voraus ofenfertig zubereiten und in der Form zugedeckt im Kühlschrank aufbewahren.",
       "img": "bilder/pouletgratin.webp",
       "src": "Betty Bossi – bettybossi.ch"
+    },
+    {
+      "name": "Arrosto di vitello (Kalbsbraten)",
+      "cat": "Wochenende",
+      "portions": 4,
+      "time": 95,
+      "ings": [
+        {
+          "q": "1",
+          "u": "kg",
+          "n": "Kalbsschulter"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "Salz, Pfeffer"
+        },
+        {
+          "q": "3",
+          "u": "EL",
+          "n": "Olivenöl zum Braten"
+        },
+        {
+          "q": "2",
+          "u": "Stück",
+          "n": "Zwiebeln"
+        },
+        {
+          "q": "2",
+          "u": "Stück",
+          "n": "Knoblauchzehen"
+        },
+        {
+          "q": "300",
+          "u": "g",
+          "n": "Karotten"
+        },
+        {
+          "q": "300",
+          "u": "g",
+          "n": "Knollensellerie"
+        },
+        {
+          "q": "4",
+          "u": "Stück",
+          "n": "Zweige Rosmarin"
+        },
+        {
+          "q": "1.5",
+          "u": "dl",
+          "n": "trockener Weisswein"
+        },
+        {
+          "q": "2.5",
+          "u": "dl",
+          "n": "Kalbsfond"
+        }
+      ],
+      "steps": "1. Kalbsschulter ca. 30 Minuten vor der Zubereitung aus dem Kühlschrank nehmen. Mit Salz, Pfeffer und ein wenig vom Öl einreiben. Zwiebeln in grobe Schnitze schneiden, Knoblauch leicht andrücken und beiseitestellen. Karotten und Sellerie grob würfeln. Backofen auf 160°C Unter-/Oberhitze vorheizen.\n2. Etwas Öl in einem Bräter mit Deckel erhitzen. Fleisch rundum goldbraun anbraten. Herausnehmen. Karotten und Sellerie im Bratensatz mit dem restlichen Öl anrösten. Zwiebeln und Knoblauch beigeben, kurz mitrösten. Rosmarin dazugeben. Mit Wein ablöschen und kurz einkochen lassen. Fond dazugiessen, Kalbsschulter zurück in den Bräter legen. Zugedeckt im Ofen ca. 45 Minuten garen, bis die Kerntemperatur ca. 65°C beträgt.\n3. Fleisch herausnehmen und vor dem Tranchieren 5–10 Minuten ruhen lassen. Sauce nach Belieben etwas einkochen lassen. Mit Salz und Pfeffer abschmecken. Kalbsschulter in Scheiben schneiden. Mit Gemüse und Sauce servieren.\nVorbereitung: Gemüse am Vortag rüsten und zugedeckt im Kühlschrank aufbewahren.\nNährwerte pro Person: ca. 53 g Eiweiss, 21 g Fett, 12 g Kohlenhydrate, 2000 kJ / 480 kcal.\nWein-Tipp: Pinot Noir Jean-René Germanier, AOC Valais, 75 cl.",
+      "img": "bilder/arrosto-di-vitello-kalbsbraten.webp",
+      "src": "Denner"
     }
   ]
 }
