@@ -12142,6 +12142,67 @@
       "steps": "1. Kalbsschulter ca. 30 Minuten vor der Zubereitung aus dem Kühlschrank nehmen. Mit Salz, Pfeffer und ein wenig vom Öl einreiben. Zwiebeln in grobe Schnitze schneiden, Knoblauch leicht andrücken und beiseitestellen. Karotten und Sellerie grob würfeln. Backofen auf 160°C Unter-/Oberhitze vorheizen.\n2. Etwas Öl in einem Bräter mit Deckel erhitzen. Fleisch rundum goldbraun anbraten. Herausnehmen. Karotten und Sellerie im Bratensatz mit dem restlichen Öl anrösten. Zwiebeln und Knoblauch beigeben, kurz mitrösten. Rosmarin dazugeben. Mit Wein ablöschen und kurz einkochen lassen. Fond dazugiessen, Kalbsschulter zurück in den Bräter legen. Zugedeckt im Ofen ca. 45 Minuten garen, bis die Kerntemperatur ca. 65°C beträgt.\n3. Fleisch herausnehmen und vor dem Tranchieren 5–10 Minuten ruhen lassen. Sauce nach Belieben etwas einkochen lassen. Mit Salz und Pfeffer abschmecken. Kalbsschulter in Scheiben schneiden. Mit Gemüse und Sauce servieren.\nVorbereitung: Gemüse am Vortag rüsten und zugedeckt im Kühlschrank aufbewahren.\nNährwerte pro Person: ca. 53 g Eiweiss, 21 g Fett, 12 g Kohlenhydrate, 2000 kJ / 480 kcal.\nWein-Tipp: Pinot Noir Jean-René Germanier, AOC Valais, 75 cl.",
       "img": "bilder/arrosto-di-vitello-kalbsbraten.webp",
       "src": "Denner"
+    },
+    {
+      "name": "Basler Mehlsuppe",
+      "cat": "Wochenende",
+      "portions": 4,
+      "time": 90,
+      "ings": [
+        {
+          "q": "150",
+          "u": "g",
+          "n": "Weissmehl"
+        },
+        {
+          "q": "1",
+          "u": "Stück",
+          "n": "Zwiebel"
+        },
+        {
+          "q": "2",
+          "u": "EL",
+          "n": "Sonnenblumenöl"
+        },
+        {
+          "q": "1.5",
+          "u": "l",
+          "n": "Gemüsebouillon"
+        },
+        {
+          "q": "2",
+          "u": "Stück",
+          "n": "Lorbeerblätter"
+        },
+        {
+          "q": "2",
+          "u": "dl",
+          "n": "kräftiger Rotwein"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "Salz"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "Pfeffer"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "gemahlene Muskatnuss"
+        },
+        {
+          "q": "100",
+          "u": "g",
+          "n": "geriebener Sbrinz"
+        }
+      ],
+      "steps": "1. Mehl in einer beschichteten Pfanne unter ständigem Rühren bei mittlerer Hitze langsam goldbraun rösten. Abkühlen lassen.\n2. Zwiebel schälen und hacken.\n3. Zwiebel im Öl andünsten.\n4. Pfanne vom Herd ziehen. Mehl beigeben und gut mischen.\n5. Bouillon dazugiessen und mit einem Schwingbesen kräftig durchrühren.\n6. Lorbeerblätter beigeben. Suppe unter gelegentlichem Rühren ca. 40 Minuten zugedeckt köcheln lassen.\n7. Wein dazugiessen und weitere 20 Minuten zugedeckt köcheln lassen.\n8. Mehlsuppe durch ein Sieb giessen. In die Pfanne zurückgeben und nochmals aufkochen.\n9. Mit Salz, Pfeffer und Muskatnuss abschmecken.\n10. Mit dem Sbrinz servieren.\nNährwerte pro Person: Energie 350 kcal • Eiweiss 14 g • Fett 16 g • Kohlenhydrate 31 g",
+      "img": "bilder/basler-mehlsuppe.webp",
+      "src": "https://migusto.migros.ch/de/rezepte/basler-mehlsuppe/81807"
     }
   ]
 }
