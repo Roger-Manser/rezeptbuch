@@ -12203,6 +12203,67 @@
       "steps": "1. Mehl in einer beschichteten Pfanne unter ständigem Rühren bei mittlerer Hitze langsam goldbraun rösten. Abkühlen lassen.\n2. Zwiebel schälen und hacken.\n3. Zwiebel im Öl andünsten.\n4. Pfanne vom Herd ziehen. Mehl beigeben und gut mischen.\n5. Bouillon dazugiessen und mit einem Schwingbesen kräftig durchrühren.\n6. Lorbeerblätter beigeben. Suppe unter gelegentlichem Rühren ca. 40 Minuten zugedeckt köcheln lassen.\n7. Wein dazugiessen und weitere 20 Minuten zugedeckt köcheln lassen.\n8. Mehlsuppe durch ein Sieb giessen. In die Pfanne zurückgeben und nochmals aufkochen.\n9. Mit Salz, Pfeffer und Muskatnuss abschmecken.\n10. Mit dem Sbrinz servieren.\nNährwerte pro Person: Energie 350 kcal • Eiweiss 14 g • Fett 16 g • Kohlenhydrate 31 g",
       "img": "bilder/basler-mehlsuppe.webp",
       "src": "https://migusto.migros.ch/de/rezepte/basler-mehlsuppe/81807"
+    },
+    {
+      "name": "Käseschnitten",
+      "cat": "Schnell",
+      "portions": 4,
+      "time": 25,
+      "ings": [
+        {
+          "q": "8",
+          "u": "Stück",
+          "n": "Scheiben Halbweiss- oder Weissbrot"
+        },
+        {
+          "q": "4",
+          "u": "EL",
+          "n": "Milch oder Weisswein (zum Beträufeln)"
+        },
+        {
+          "q": "150",
+          "u": "g",
+          "n": "Appenzeller"
+        },
+        {
+          "q": "100",
+          "u": "g",
+          "n": "Tilsiter"
+        },
+        {
+          "q": "2",
+          "u": "Stück",
+          "n": "Eier"
+        },
+        {
+          "q": "0.5",
+          "u": "EL",
+          "n": "Mehl"
+        },
+        {
+          "q": "4",
+          "u": "EL",
+          "n": "Milch oder Weisswein (für die Käsemasse)"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "wenig Paprika"
+        },
+        {
+          "q": "0.25",
+          "u": "TL",
+          "n": "Salz"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "wenig Pfeffer"
+        }
+      ],
+      "steps": "1. Ofen auf 220 Grad vorheizen. Brotscheiben auf ein mit Backpapier belegtes Blech legen und mit der Milch (oder dem Weisswein) beträufeln.\n2. Appenzeller und Tilsiter fein in eine Schüssel reiben. Eier verklopfen, mit dem Mehl, Milch (oder Weisswein), Paprika, Salz und Pfeffer unter den geriebenen Käse mischen. Die Käsemasse gleichmässig auf den Brotscheiben verteilen.\n3. Im oberen Teil des vorgeheizten Ofens ca. 15 Minuten backen, bis die Käseschnitten goldbraun sind.\nDazu passt: Blattsalat.\nVariante Toast Hawaii: Toastbrotscheiben mit je 1/2 Tranche Schinken, 1 Scheibe Ananas und 1 Scheibe Raclettekäse belegen, mit 1 abgetropften Herzkirsche aus der Dose garnieren. Backen wie Käseschnitten.\nNährwerte pro Portion (1/4): 551 kcal, Fett 24 g, Kohlenhydrate 54 g, Eiweiss 29 g.",
+      "img": "bilder/kaeseschnitten.webp",
+      "src": "https://www.bettybossi.ch/de/rezepte/rezept/kaseschnitten-10006790/"
     }
   ]
 }
