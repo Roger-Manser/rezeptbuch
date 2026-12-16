@@ -12345,6 +12345,72 @@
       "steps": "1. Randen schneiden: Die gekochten Randen in sehr feine Würfel (ca. 3–4 mm) schneiden und in ein Sieb geben, damit überschüssiger Saft abtropft.\n2. Tatar marinieren: Schalotte und Kapern fein hacken. Mit Randenwürfeln, Schnittlauch, Olivenöl, Balsamico und Senf mischen. Kräftig mit Salz und Pfeffer abschmecken und über Nacht durchziehen lassen.\n3. Meerrettich-Mousse: Crème fraîche, Frischkäse, Meerrettich und Zitronensaft glattrühren, mit Salz abschmecken. In einen kleinen Spritzbeutel (oder Gefrierbeutel) füllen und kaltstellen.\n4. Anrichten (2 Min. vor dem Servieren): Je eine Pumpernickel-Scheibe auf kleine Teller legen. Einen Servierring (ca. 6 cm) daraufsetzen, das Tatar einfüllen, leicht andrücken und den Ring abziehen. Mit dem Spritzbeutel 3 kleine Tupfen Meerrettich-Mousse auf und neben das Tatar setzen und mit Kresse garnieren.",
       "img": "bilder/randen-tatar-mit-meerrettich-mousse-pumpernickel.webp",
       "src": ""
+    },
+    {
+      "name": "Spekulatius-Tiramisu im Glas",
+      "cat": "Dessert",
+      "portions": 4,
+      "time": 21,
+      "ings": [
+        {
+          "q": "250",
+          "u": "g",
+          "n": "Mascarpone"
+        },
+        {
+          "q": "150",
+          "u": "g",
+          "n": "Magerquark oder Naturjoghurt"
+        },
+        {
+          "q": "150",
+          "u": "ml",
+          "n": "Vollrahm (Sahne)"
+        },
+        {
+          "q": "50",
+          "u": "g",
+          "n": "Puderzucker"
+        },
+        {
+          "q": "1",
+          "u": "Päckchen",
+          "n": "Vanillezucker"
+        },
+        {
+          "q": "0.5",
+          "u": "TL",
+          "n": "Zimt"
+        },
+        {
+          "q": "16-20",
+          "u": "Stück",
+          "n": "Gewürzspekulatius"
+        },
+        {
+          "q": "120",
+          "u": "ml",
+          "n": "kalter Espresso"
+        },
+        {
+          "q": "2",
+          "u": "EL",
+          "n": "Amaretto oder Orangenlikör (optional)"
+        },
+        {
+          "q": "1",
+          "u": "EL",
+          "n": "ungesüsstes Kakaopulver"
+        },
+        {
+          "q": "4",
+          "u": "Stück",
+          "n": "ganze Spekulatius zur Deko"
+        }
+      ],
+      "steps": "1. Crème anrühren: Mascarpone, Quark, Puderzucker, Vanillezucker und Zimt mit dem Handrührgerät glattrühren. Vollrahm steif schlagen und vorsichtig unter die Mascarpone-Masse heben.\n2. Espresso vorbereiten: Kalten Espresso in einen tiefen Teller giessen. Nach Wunsch mit Amaretto mischen.\n3. Schichten: Je einen Blecks Crème auf den Boden der 4 Gläser geben. Spekulatius passend brechen, ganz kurz (max. 1 Sekunde) in den Espresso tauchen und auf die Crème schichten.\n4. Abschliessen: Vorgang wiederholen, bis die Gläser gefüllt sind – mit einer glatten Schicht Mascarpone-Crème abschliessen. Gläser mit Frischhaltefolie abdecken und über Nacht kühlen (mindestens 6 Stunden).\n5. Anrichten (1 Min. vor dem Servieren): Gläser aus dem Kühlschrank nehmen, kurz vor dem Servieren durch ein feines Sieb dick mit Kakaopulver bestäuben und je einen ganzen Spekulatius leicht schräg in die Crème stecken.",
+      "img": "bilder/spekulatius-tiramisu-im-glas.webp",
+      "src": ""
     }
   ]
 }
