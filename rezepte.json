@@ -12264,6 +12264,87 @@
       "steps": "1. Ofen auf 220 Grad vorheizen. Brotscheiben auf ein mit Backpapier belegtes Blech legen und mit der Milch (oder dem Weisswein) beträufeln.\n2. Appenzeller und Tilsiter fein in eine Schüssel reiben. Eier verklopfen, mit dem Mehl, Milch (oder Weisswein), Paprika, Salz und Pfeffer unter den geriebenen Käse mischen. Die Käsemasse gleichmässig auf den Brotscheiben verteilen.\n3. Im oberen Teil des vorgeheizten Ofens ca. 15 Minuten backen, bis die Käseschnitten goldbraun sind.\nDazu passt: Blattsalat.\nVariante Toast Hawaii: Toastbrotscheiben mit je 1/2 Tranche Schinken, 1 Scheibe Ananas und 1 Scheibe Raclettekäse belegen, mit 1 abgetropften Herzkirsche aus der Dose garnieren. Backen wie Käseschnitten.\nNährwerte pro Portion (1/4): 551 kcal, Fett 24 g, Kohlenhydrate 54 g, Eiweiss 29 g.",
       "img": "bilder/kaeseschnitten.webp",
       "src": "https://www.bettybossi.ch/de/rezepte/rezept/kaseschnitten-10006790/"
+    },
+    {
+      "name": "Randen-Tatar mit Meerrettich-Mousse & Pumpernickel",
+      "cat": "Wochenende",
+      "portions": 4,
+      "time": 27,
+      "ings": [
+        {
+          "q": "250",
+          "u": "g",
+          "n": "gekochte Randen (Rote Bete, vakuumiert)"
+        },
+        {
+          "q": "1",
+          "u": "Stück",
+          "n": "kleine Schalotte"
+        },
+        {
+          "q": "1",
+          "u": "EL",
+          "n": "Kapern, abgetropft"
+        },
+        {
+          "q": "1",
+          "u": "EL",
+          "n": "fein geschnittener Schnittlauch"
+        },
+        {
+          "q": "1.5",
+          "u": "EL",
+          "n": "Olivenöl"
+        },
+        {
+          "q": "1",
+          "u": "EL",
+          "n": "dunkler Balsamico-Essig"
+        },
+        {
+          "q": "1",
+          "u": "TL",
+          "n": "mittelscharfer Senf"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "Salz, schwarzer Pfeffer"
+        },
+        {
+          "q": "100",
+          "u": "g",
+          "n": "Crème fraîche"
+        },
+        {
+          "q": "50",
+          "u": "g",
+          "n": "Doppelrahm-Frischkäse"
+        },
+        {
+          "q": "2",
+          "u": "TL",
+          "n": "Sahnemeerrettich (Glas)"
+        },
+        {
+          "q": "1",
+          "u": "Spritzer",
+          "n": "Zitronensaft"
+        },
+        {
+          "q": "4",
+          "u": "Stück",
+          "n": "runde Scheiben Pumpernickel (ca. 6 cm Ø)"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "etwas Kresse oder Dill zur Dekoration"
+        }
+      ],
+      "steps": "1. Randen schneiden: Die gekochten Randen in sehr feine Würfel (ca. 3–4 mm) schneiden und in ein Sieb geben, damit überschüssiger Saft abtropft.\n2. Tatar marinieren: Schalotte und Kapern fein hacken. Mit Randenwürfeln, Schnittlauch, Olivenöl, Balsamico und Senf mischen. Kräftig mit Salz und Pfeffer abschmecken und über Nacht durchziehen lassen.\n3. Meerrettich-Mousse: Crème fraîche, Frischkäse, Meerrettich und Zitronensaft glattrühren, mit Salz abschmecken. In einen kleinen Spritzbeutel (oder Gefrierbeutel) füllen und kaltstellen.\n4. Anrichten (2 Min. vor dem Servieren): Je eine Pumpernickel-Scheibe auf kleine Teller legen. Einen Servierring (ca. 6 cm) daraufsetzen, das Tatar einfüllen, leicht andrücken und den Ring abziehen. Mit dem Spritzbeutel 3 kleine Tupfen Meerrettich-Mousse auf und neben das Tatar setzen und mit Kresse garnieren.",
+      "img": "bilder/randen-tatar-mit-meerrettich-mousse-pumpernickel.webp",
+      "src": ""
     }
   ]
 }
