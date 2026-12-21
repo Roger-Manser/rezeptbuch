@@ -12411,6 +12411,67 @@
       "steps": "1. Crème anrühren: Mascarpone, Quark, Puderzucker, Vanillezucker und Zimt mit dem Handrührgerät glattrühren. Vollrahm steif schlagen und vorsichtig unter die Mascarpone-Masse heben.\n2. Espresso vorbereiten: Kalten Espresso in einen tiefen Teller giessen. Nach Wunsch mit Amaretto mischen.\n3. Schichten: Je einen Blecks Crème auf den Boden der 4 Gläser geben. Spekulatius passend brechen, ganz kurz (max. 1 Sekunde) in den Espresso tauchen und auf die Crème schichten.\n4. Abschliessen: Vorgang wiederholen, bis die Gläser gefüllt sind – mit einer glatten Schicht Mascarpone-Crème abschliessen. Gläser mit Frischhaltefolie abdecken und über Nacht kühlen (mindestens 6 Stunden).\n5. Anrichten (1 Min. vor dem Servieren): Gläser aus dem Kühlschrank nehmen, kurz vor dem Servieren durch ein feines Sieb dick mit Kakaopulver bestäuben und je einen ganzen Spekulatius leicht schräg in die Crème stecken.",
       "img": "bilder/spekulatius-tiramisu-im-glas.webp",
       "src": ""
+    },
+    {
+      "name": "Kalbsleber venezianisch – fegato veneziano",
+      "cat": "Schnell",
+      "portions": 4,
+      "time": 20,
+      "ings": [
+        {
+          "q": "600",
+          "u": "g",
+          "n": "Kalbsleber, gut pariert"
+        },
+        {
+          "q": "400",
+          "u": "g",
+          "n": "rote Zwiebeln"
+        },
+        {
+          "q": "50",
+          "u": "ml",
+          "n": "Aceto Balsamico"
+        },
+        {
+          "q": "2",
+          "u": "Blätter",
+          "n": "Salbei, gehackt"
+        },
+        {
+          "q": "50",
+          "u": "g",
+          "n": "Butter"
+        },
+        {
+          "q": "2",
+          "u": "EL",
+          "n": "mildes Olivenöl"
+        },
+        {
+          "q": "1",
+          "u": "Schuss",
+          "n": "Rotwein"
+        },
+        {
+          "q": "1",
+          "u": "Prise",
+          "n": "Salz"
+        },
+        {
+          "q": "",
+          "u": "",
+          "n": "schwarzer Pfeffer aus der Mühle"
+        },
+        {
+          "q": "2",
+          "u": "EL",
+          "n": "Petersilie, frisch gehackt"
+        }
+      ],
+      "steps": "1. Vorab ein Hinweis: Alles mit kräftiger Hitze und schnell machen! Alle Zutaten vorbereiten und zurechtstellen, damit die Leber nach dem Anbraten nicht zu lange liegt.\n2. Olivenöl und Butter in einer Pfanne erhitzen, bis es schäumt. Kalbsleber in 1 cm breiten Streifen sehr kurz und scharf anbraten, dann herausnehmen.\n3. Zwiebeln in feinen Ringen oder Streifen in der Pfanne anschwitzen, bis sie ganz leicht gebräunt sind. Gehackten Salbei kurz mitrösten. Mit Balsamico ablöschen. Einen kräftigen Schuss Rotwein zugiessen und etwas Pfeffer aus der Mühle darüber streuen.\n4. Während das Ganze auf die Hälfte reduziert (ca. eine halbe Minute), die Leber dazugeben und flott unterrühren. Sie ist nach dem Anbraten durch die Restwärme ohnehin bereits fast gar – nicht mehr kochen lassen, sonst wird die Leber hart!\n5. Unmittelbar vor dem Anrichten eine kleine Prise Salz zugeben.\n6. Vorgewärmte Teller bereitstellen. Die Leber darauf anrichten, etwas frischen Pfeffer darüber mahlen und reichlich Petersilie darüber streuen.\nTipps: Dazu passt ein gutes Weissbrot zum Sosse tunken oder grob gestampfte gekochte Kartoffeln, unter die klein geschnittener Rucola gemischt wird – als hübsche Kugel anrichten und rotes Meersalz darüber streuen. Unbedingt einen Salatteller mit frischen, knackigen Salaten (z. B. Lollo Rosso, Rucola) mit Zitronensaft und frischen Kräutern dazu reichen. Das Rezept funktioniert auch mit Putenleber, ist aber kein Vergleich zur Kalbsleber.\nNährwerte pro Portion: 333 kcal | Eiweiss 23,8 g | Fett 19,3 g | Kohlenhydrate 14,4 g",
+      "img": "bilder/kalbsleber-venezianisch-fegato-veneziano.webp",
+      "src": "Chefkoch – Rockyrakete"
     }
   ]
 }
