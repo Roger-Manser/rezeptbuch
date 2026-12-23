@@ -511,6 +511,7 @@ const CHANGELOG = [
   {v:'9.18', d:'2026-12-23', items:[
     'Bild-Upload 409-Fix: Cache-Busting bei SHA-Abfrage, direkter SHA-Refresh bei Konflikt',
     'ghGetSha ebenfalls mit Cache-Busting gegen veraltete CDN-Antworten',
+    'Nach Bild-Upload zeigt die App sofort das neue Bild statt der gecachten Version',
   ]},
   {v:'9.17', d:'2026-11-02', items:[
     '🎨 CHANGE-TRACKING: Alle Änderungen farblich + persistent!',
@@ -904,6 +905,10 @@ const timers = {}; // index -> {remaining, running, intervalId}
 
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+// Cache-Busting für Rezeptbilder – nach Upload frisches Bild laden
+let imgCacheBust={};
+function imgUrl(path){if(!path)return'';const cb=imgCacheBust[path];return cb?path+'?t='+cb:path;}
+function bustImgCache(path){imgCacheBust[path]=Date.now();}
 function nameKey(n){return String(n||'').trim().toLowerCase()}
 
 /* ---------- Speicherung ---------- */
@@ -994,7 +999,7 @@ function entryHTML(r){
   const rt=getRating(r);
   const meta=[ (r.portions||'?')+' Port.', (r.time?r.time+' Min.':null), (r.src||null), (rt?('★ '+rt):null) ].filter(Boolean).join(' · ');
   return '<div class="entry" onclick="openView(\''+r.id+'\')">'+
-    (r.img?'<img class="th" loading="lazy" src="'+esc(r.img)+'" alt="" onerror="this.remove()">':'')+
+    (r.img?'<img class="th" loading="lazy" src="'+esc(imgUrl(r.img))+'" alt="" onerror="this.remove()">':'')+
     '<span class="tag '+catClass(r.cat)+'">'+catIcon(r.cat)+' '+esc(r.cat.toUpperCase())+'</span>'+
     '<div class="mid"><div class="t1">'+esc(r.name)+'</div><div class="t2">'+meta+'</div></div>'+
     (isFav(r)?'<span class="fav">★</span>':'')+'</div>';
@@ -1104,7 +1109,7 @@ function renderView(){
   document.getElementById('vMeta').textContent=[r.cat,(r.time?r.time+' Min.':null),(r.src?'Quelle: '+r.src:null),'Grundrezept für '+base+' Port.'].filter(Boolean).join(' · ');
   document.getElementById('vFav').classList.toggle('on', isFav(r));
   const im=document.getElementById('vImg');
-  if(r.img){ im.hidden=false; im.src=r.img; } else { im.hidden=true; im.removeAttribute('src'); }
+  if(r.img){ im.hidden=false; im.src=imgUrl(r.img); } else { im.hidden=true; im.removeAttribute('src'); }
   document.getElementById('vPortions').textContent=viewPortions;
   // Zutaten
   document.getElementById('vIngs').innerHTML=(r.ings||[]).length
@@ -1801,7 +1806,7 @@ async function saveRecipe(){
     if(btn){ btn.disabled=true; btn.textContent='Bild wird hochgeladen…'; }
     const p=await commitPendingImage(name);
     if(btn){ btn.disabled=false; btn.textContent=old; }
-    if(p) img=p;
+    if(p){ img=p; bustImgCache(p); }
   }
   const obj={ id:editRecipeId||uid(), name, cat:document.getElementById('rcCat').value,
     portions:parseInt(document.getElementById('rcPortions').value)||null,
@@ -2239,6 +2244,7 @@ async function handleImageUpload(input){
     const recipeName=document.getElementById('rcName').value.trim()||'rezept';
     const path='bilder/'+slugify(recipeName)+'.webp';
     await uploadImage(resized,path);
+    bustImgCache(path);
     // rcImg-Feld mit Pfad ausfüllen
     document.getElementById('rcImg').value=path;
     setH('✓ Bild hochgeladen und eingestellt','');
@@ -2360,7 +2366,7 @@ async function buildPDFBlob(r, portions){
   doc.text(meta, M, y); y+=6;
 
   // Bild
-  const im=await loadImageData(r.img);
+  const im=await loadImageData(imgUrl(r.img));
   if(im){
     const maxH=70; let w=CW, h=w*im.h/im.w;
     if(h>maxH){ h=maxH; w=h*im.w/im.h; }
